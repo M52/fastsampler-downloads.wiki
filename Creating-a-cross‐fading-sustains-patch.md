@@ -25,8 +25,3 @@ Just above the keyboard you can see the total memory used by the current instanc
 At the top you can see the instance's "busy" indicator and an information pane that shows messages such as warnings or errors. Lastly, there's a panic button in the top right which, when clicked, will immediately stop all audio and MIDI processing.
 
 ![alt](https://fastsampler.matthiascalis.nl/wiki-files/create-a-sustains-patch/indicators.png)
-
-Let's load in the con sordino patch by dragging and dropping it onto an instrument slot. This will show all patches inside the .gig file. We'll just grab the one with the release samples in it:
-
-![alt](https://fastsampler.matthiascalis.nl/wiki-files/create-a-sustains-patch/load_and_convert_small.avif)
-
